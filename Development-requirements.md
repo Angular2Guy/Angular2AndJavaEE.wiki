@@ -3,7 +3,7 @@
 * Eclipse Neon or newer
 * Wildfly 10 or newer -> any Java EE 6 server will do
 * JBoss Plugin JBoss AS, WildFly & EAP Server Tools 3.2.0 or newer. -> other Java EE 6 servers have different plugins so use the plugin for your server
-* Plugin TypeScript 1.8.0 or newer -> If webstorm is availiable I suggest using it.
+* Plugin TypeScript 1.8.0 or newer -> If webstorm is availiable I suggest to use it.
 * Maven 3.3.3 or newer.
 * Node 4-6.9
 * Npm 3 or newer
