@@ -13,6 +13,7 @@ The intention is to have a local enviroment with fast redeployment of your code 
 ## Setup
 * Check out the project
 * Open a shell and cd into the directory carrental-web/src/main/angular2/carrental
+* Execute npm install --save-dev angular-cli@latest for Angular Cli installation -> takes some time
 * Execute npm install for dependency resolution -> takes some time
 * Execute ng serve to start the UI -> http://localhost:4200/ shows the welcome page.
 * Add the carrental projects to the wildfly deployment in eclipse
