@@ -11,3 +11,5 @@ Documentation
 [Project structure](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Project-structure)
 
 [Maven build](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Maven-build)
+
+[Backend in Java EE](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Backend-in-Java-EE)
