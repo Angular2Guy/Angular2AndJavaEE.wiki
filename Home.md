@@ -13,3 +13,5 @@ Documentation
 [Maven build](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Maven-build)
 
 [Backend in Java EE](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Backend-in-Java-EE)
+
+[Docker Image for Testing](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Testing-with-Docker-Images)
