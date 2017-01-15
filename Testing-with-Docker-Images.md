@@ -11,4 +11,5 @@ To stop the image use: "mvn docker:stop" (for Websphere add "-DprodDocker=WS")
 
 That makes testing the Ear easy and enables testing on other App Servers. 
 
-In future the Build will be extended to test the Ear on Weblogic. 
+In future the Ear will be tested on Weblogic but it does not provide a Version for Docker Images. Everybody who wants to test on Weblogic needs to build their own image: 
+http://www.adam-bien.com/roller/abien/entry/how_to_dockerize_weblogic_for
