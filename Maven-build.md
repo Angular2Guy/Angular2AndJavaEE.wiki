@@ -17,7 +17,10 @@ In the war project are several steps performed.
 3. In target/angular2/carrental/ npm install is called to resolve the dependencies
 
 4. In target/angular2/carrental/ ng build --prod --base-href "/carrental-web/" is called to build an optimized bundle. (--base-href is needed to set baseref)
+5. In target/angular2/carrental/ ng test --browser PhantomJS --reporters junit --single-run is called to run the jasmine tests for the carrental application. If a test fails the junit reporter breaks the build.
 
-5. The war plugin includes the directories for the Angular Cli bundle and the translations and builds the war.
+6. The war plugin includes the directories for the Angular Cli bundle and the translations and builds the war.
 
 The command ng build --prod --base-ref "carrental-web" builds a tree shaken/uglified bundle with the right bref for routing to work. Angular Cli will offer the --aot option for further optimization and splitting of the bundle according to routes. That will get the initial load even further down.
+
+The command ng test --browser PhantomJS --reporters junit --single-run runs the Jasmine tests of the Angular 2 Application once on the PhantomJS browser. The PhantomJS browser is headless and can be used as npm dependency to run the tests on. The junit reporter of Karma returns a Junit Xml file to Maven that breaks the build if one of the tests fails. The Parameter --single-run tells Karma to run the tests once and then exit so that a build server has not stale processes in the background.
