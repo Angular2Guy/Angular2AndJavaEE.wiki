@@ -7,7 +7,7 @@ The intention is to have a local enviroment with fast redeployment of your code 
 * Install Angular Cli -> execute on a shell "npm install -g angular-cli@latest"
 * Install Eclipse JBoss Plugin "http://download.jboss.org/jbosstools/neon/stable/updates/"
 * Add in Eclipse the Server Runtime Environment for Wildfly and connect it to your the wildfly installation.
-* Install Eclipse Typescript Plugin "http://eclipse-update.palantir.com/eclipse-typescript/" -> you can omit the step if you use webstorm
+* Install Typescript.Java "http://oss.opensagres.fr/typescript.ide/1.2.0-SNAPSHOT/" -> you can omit the step if you use webstorm
 * Optionally install Webstorm for the UI.
 
 ## Setup
