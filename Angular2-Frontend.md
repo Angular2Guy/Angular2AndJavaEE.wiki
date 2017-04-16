@@ -12,7 +12,7 @@ The Ui shows the Angular 2 features:
 * A detail component with encapsulated sub components
 * Encapsulated components with form validation
 * Tests for the root component and the validation
-* Translation to german and english (with ng2-translate)
+* Translation to german and english (with Angular i18n)
 * The Ui is updated the the Angular2 modulesystem
 
 The Ui misses full crud functions. These features will be added in future.
