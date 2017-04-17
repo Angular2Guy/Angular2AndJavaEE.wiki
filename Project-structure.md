@@ -1,6 +1,6 @@
 # Project details
 
-The project is a simple carrental app that shows some features of Maven, Angular 2, Angular Cli and Java EE 6. It is a maven multi module project with  ear, ejb and war modules. 
+The project is a simple carrental app that shows some features of Maven, Angular, Angular Cli and Java EE 6. It is a maven multi module project with  ear, ejb and war modules. 
 
 The ear module is for packaging an ear that can be deployed.
 
