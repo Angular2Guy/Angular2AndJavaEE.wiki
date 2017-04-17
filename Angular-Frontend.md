@@ -4,7 +4,7 @@ The frontend uses Angular Cli for the optimized build(ng build --prod). Angular 
 Angular Cli can be used to update the Ui with the update process(described in Angular-Cli repo). 
 
 ###  Ui Features
-The Ui shows the Angular 2 features:
+The Ui shows the Angular features:
 
 * A rest service with observables and typed responses
 * A component with routing
