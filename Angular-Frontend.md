@@ -13,6 +13,6 @@ The Ui shows the Angular features:
 * Encapsulated components with form validation
 * Tests for the root component and the validation
 * Translation to german and english (with Angular i18n)
-* The Ui is updated the the Angular2 modulesystem
+* The Ui is updated the the Angular modulesystem
 
 The Ui misses full crud functions. These features will be added in future.
