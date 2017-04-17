@@ -1,6 +1,6 @@
 # Java EE with Angular Blue Print
 
-The intention of this project is to show an example of the integration of Java EE and Angular 2 with Maven as build tool. 
+The intention of this project is to show an example of the integration of Java EE and Angular with Maven as build tool. 
 
 Angular can be used in a corporate environment with continous integration and deployment on a Java EE container. The requirements are listed in the Readme and in this wiki. If the requirements can be met Angular is an option. 
 
