@@ -14,6 +14,6 @@ Documentation
 
 [Backend in Java EE](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Backend-in-Java-EE)
 
-[Angular2 Frontend](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Angular2-Frontend)
+[Angular Frontend](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Angular2-Frontend)
 
 [Docker Image for Testing](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Testing-with-Docker-Images)
