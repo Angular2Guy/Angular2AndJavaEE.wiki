@@ -26,3 +26,5 @@ The command ng build --prod --base-ref "carrental-web" builds a tree shaken/ugli
 The command ng test --browser PhantomJS --reporters junit --single-run runs the Jasmine tests of the Angular 2 Application once on the PhantomJS browser. The PhantomJS browser is headless and can be used as npm dependency to run the tests on. The junit reporter of Karma returns a Junit Xml file to Maven that breaks the build if one of the tests fails. The Parameter --single-run tells Karma to run the tests once and then exit so that a build server has not stale processes in the background.
 
 To build the application execute 'mvn clean install'.
+
+The TravisCI build is [here](https://travis-ci.org/Angular2Guy/Angular2AndJavaEE) it executes the build process and and shows the build log. The result is the Ear.
