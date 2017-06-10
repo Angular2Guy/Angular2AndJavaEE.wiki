@@ -17,3 +17,4 @@ Documentation
 [Angular Frontend](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Angular-Frontend)
 
 [Docker Image for Testing](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Testing-with-Docker-Images)
+[Swagger UI](https://github.com/Angular2Guy/Angular2AndJavaEE/wiki/Swagger-Ui)
