@@ -2,4 +2,6 @@ For the development of the rest services Swagger Ui has been added. Swagger Ui e
 
 Swagger is configured with the Annotations @Api and @ApiOperations and reads the Java EE Annotations for configuration. 
 
+The swagger UI is not included in any Maven build because it is considered a development feature.
+
 Currently Swagger is only supported on Wildfly other Appserves might need to change the port number in the Class CrApplication.
