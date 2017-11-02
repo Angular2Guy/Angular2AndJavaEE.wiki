@@ -7,4 +7,4 @@
 * Maven 3.3.3 or newer.
 * Node 4-6.9
 * Npm 3 or newer
-* Angular Cli 1.0.0 or newer -> If you can get all dependencies you are probably good.
+* Angular Cli 1.5.0 or newer -> If you can get all dependencies you are probably good.
