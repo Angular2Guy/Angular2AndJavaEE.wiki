@@ -14,5 +14,4 @@ The Ui shows the Angular features:
 * Tests for the root component and the validation
 * Translation to german and english (with Angular i18n)
 * The Ui is updated the the Angular modulesystem
-
-The Ui misses full crud functions. These features will be added in future.
+* The Ui uses the proxy feature of Angular-Cli to avoid Cors problems
