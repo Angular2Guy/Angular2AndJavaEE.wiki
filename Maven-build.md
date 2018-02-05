@@ -12,11 +12,11 @@ In the ejb project the sources and resources are build and bundled in a ejb jar.
 In the war project are several steps performed.
 1. The directories dist/ and node_modules are cleaned
 
-2. The directory src/main/angular2 is copied to target (without dependencies only a few kb)
+2. The directory src/main/angular is copied to target (without dependencies only a few kb)
 
-3. In target/angular2/carrental/ npm install is called to resolve the dependencies
+3. In target/angular/carrental/ npm install is called to resolve the dependencies
 
-4. In target/angular2/carrental/ ng build --prod --aot --base-href "/carrental-web/" is called to build an optimized bundle. (--base-href is needed to set baseref)
+4. In target/angular/carrental/ ng build --prod --aot --base-href "/carrental-web/" is called to build an optimized bundle. (--base-href is needed to set baseref)
 5. In target/angular2/carrental/ ng test --browser PhantomJS --reporters junit --single-run is called to run the jasmine tests for the carrental application. If a test fails the junit reporter breaks the build.
 
 6. The war plugin includes the directories for the Angular Cli bundle and the translations and builds the war.
